@@ -113,9 +113,10 @@ impl Projects {
     fn toolbar(&mut self, ctx: &egui::Context, enabled: bool) -> Option<Command> {
         let mut command = None;
         let title = format!(
-            "{}{} - VOICEVOX 바로 읽기",
+            "{}{} - {}",
             if self.dirty { "*" } else { "" },
-            self.name()
+            self.name(),
+            crate::APP_NAME
         );
         if self.title != title {
             self.title = title;

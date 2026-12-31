@@ -33,6 +33,8 @@ use saving::Saving;
 use script::{PlayRange, Script};
 use serde_json::Value;
 
+const APP_NAME: &str = "보이보 한국어 생성기";
+
 fn main() -> eframe::Result {
     let options = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
@@ -42,7 +44,7 @@ fn main() -> eframe::Result {
         ..Default::default()
     };
     eframe::run_native(
-        "VOICEVOX 바로 읽기",
+        APP_NAME,
         options,
         Box::new(|cc| {
             dpi::install(cc);

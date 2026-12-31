@@ -1,13 +1,13 @@
-# VOICEVOX 바로 읽기
+# 보이보 한국어 생성기 (VOICEVOX Korean Generator)
 
 한국어 대사를 입력하면 일본어 발음으로 변환해 VOICEVOX 목소리로 읽어 주는 **비공식 Windows용 프로그램**입니다. 대사마다 캐릭터와 말투를 지정하고, 대화 전체를 듣거나 WAV 파일로 저장할 수 있습니다.
 
-**[Windows x64용 최신 버전 다운로드](https://github.com/yunchun820/voicevox-reader/releases/latest/download/voicevox-reader-windows-x64.zip)**　[릴리스 목록](https://github.com/yunchun820/voicevox-reader/releases)　[VOICEVOX 공식 홈페이지](https://voicevox.hiroshiba.jp/)
+**[Windows x64용 최신 버전 다운로드](https://github.com/yunchun820/voicevox-korean-generator/releases/latest/download/voicevox-korean-generator-windows-x64.zip)**　[릴리스 목록](https://github.com/yunchun820/voicevox-korean-generator/releases)　[VOICEVOX 공식 홈페이지](https://voicevox.hiroshiba.jp/)
 
 ## 처음 실행하기
 
 1. [VOICEVOX 공식 홈페이지](https://voicevox.hiroshiba.jp/)에서 Windows용 VOICEVOX를 설치합니다. 첫 실행 시 [공식 설치 안내](https://voicevox.hiroshiba.jp/how_to_use/)에 따라 음성 합성 엔진까지 설치합니다.
-2. 위의 Windows x64용 ZIP을 풀고 `voicevox-reader.exe`를 실행합니다. 별도로 Rust나 Python을 설치할 필요가 없습니다.
+2. 위의 Windows x64용 ZIP을 풀고 `voicevox-korean-generator.exe`를 실행합니다. 별도로 Rust나 Python을 설치할 필요가 없습니다.
 3. 목소리 목록이 나타나면 한국어 대사를 입력하고 **Enter**를 누릅니다. 연결되지 않으면 VOICEVOX를 실행한 뒤 **다시 연결**을 누르세요.
 
 이 앱은 PC에서 실행되는 [VOICEVOX ENGINE](https://github.com/VOICEVOX/voicevox_engine)에 연결합니다. 한국어 소리를 일본어 음성으로 표현하므로 실제 한국어 발음과 차이가 있을 수 있습니다.
@@ -121,7 +121,7 @@ cargo build --release --locked
 cargo test --release --locked
 ```
 
-일반 빌드 결과는 `target/release/voicevox-reader.exe`입니다. 별도의 엔진 연동 테스트는 설치된 VOICEVOX와 음소거된 오디오 출력을 사용합니다.
+일반 빌드 결과는 `target/release/voicevox-korean-generator.exe`입니다. 별도의 엔진 연동 테스트는 설치된 VOICEVOX와 음소거된 오디오 출력을 사용합니다.
 
 ```powershell
 cargo test --release --locked live_reader -- --ignored --nocapture
