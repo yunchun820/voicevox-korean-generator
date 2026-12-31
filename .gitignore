@@ -1,0 +1,16 @@
+/target/
+/.idea/
+/.vscode/
+.env
+.env.*
+*.pdb
+*.exe
+*.zip
+*.wav
+*.vvread
+*.vvtune
+preferences.json
+favorites.json
+*.tmp
+Thumbs.db
+.DS_Store
